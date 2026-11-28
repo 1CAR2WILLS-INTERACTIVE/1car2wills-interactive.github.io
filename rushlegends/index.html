@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Rush Legends | 1Car2Wills Games</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+<script>
+const DOWNLOAD_EXE = "https://drive.google.com/uc?export=download&id=1nTAuKRjNZIrRl1RdsqSRbmfMkh8Z1m0L";
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff; --bg-2: #f4f4f4; --line: #dcdcdc; --text: #111; --muted: #666;
+    --accent: #e0182d;
+    --radius: 14px;
+    --display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font-family: "Barlow", "Segoe UI", system-ui, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { width: min(860px, 100% - 40px); margin: 0 auto; }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; width: min(1120px, 100% - 40px); }
+  .brand { font-family: var(--display); font-size: 26px; letter-spacing: .03em; text-transform: uppercase; text-decoration: none; }
+  nav a.back { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 15px; }
+  nav a.back:hover { color: var(--text); }
+
+  header.hero { background: #0b0b0d; color: #fff; padding: 80px 0 64px; }
+  .tag { display: inline-block; background: var(--accent); color: #fff; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; padding: 6px 14px; border-radius: 999px; margin-bottom: 14px; }
+  .hero h1 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(48px, 9vw, 104px); line-height: .95; margin: 0 0 14px; }
+  .hero h1 span { color: var(--accent); }
+  .hero p { font-size: 20px; color: #ccc; margin: 0 0 28px; max-width: 600px; }
+
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 30px; border-radius: 999px; font-weight: 700; font-size: 18px; text-decoration: none; background: var(--accent); color: #fff; box-shadow: 0 8px 28px rgba(224,24,45,.4); transition: transform .15s, background .15s; }
+  .btn:hover { transform: translateY(-2px); background: #b8111f; }
+  .btn svg { width: 22px; height: 22px; fill: currentColor; }
+
+  main { padding: 56px 0 80px; }
+  h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: .02em; font-size: clamp(30px, 4.5vw, 44px); line-height: 1.05; margin: 56px 0 18px; }
+  h2:first-child { margin-top: 0; }
+
+  .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; margin-bottom: 18px; background: #fff; }
+  .card h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 28px; margin: 0 0 8px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .pill { font-family: "Barlow", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; background: var(--bg-2); color: var(--muted); }
+  .pill.new { background: var(--accent); color: #fff; }
+  .card ul { margin: 0; padding-left: 20px; }
+  .card li { margin: 6px 0; }
+  .card li b { font-weight: 700; }
+
+  footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; width: min(1120px, 100% - 40px); }
+</style>
+<style>
+  section.game { background: #0b0b0d; padding: 28px 0; }
+  section.game #unity-container.unity-desktop { position: relative; left: auto; top: auto; transform: none; margin: 0 auto; width: fit-content; max-width: 100%; }
+  section.game #unity-container.unity-mobile { position: relative; width: 100%; height: 100svh; }
+  section.game .unity-desktop #unity-canvas { max-width: 100%; height: auto !important; aspect-ratio: 960 / 600; }
+  section.game #unity-build-title { color: #fff; }
+  #unity-footer { height: 38px; }
+</style>
+
+  </head>
+  <body>
+<!-- RL-PATCHNOTES -->
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/">1Car2Wills</a>
+    <a class="back" href="/">&larr; All games</a>
+  </div>
+</nav>
+<section class="game">
+    <div id="unity-container" class="unity-desktop">
+      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
+      <div id="unity-loading-bar">
+        <div id="unity-logo"></div>
+        <div id="unity-progress-bar-empty">
+          <div id="unity-progress-bar-full"></div>
+        </div>
+      </div>
+      <div id="unity-warning"> </div>
+      <div id="unity-footer">
+        <div id="unity-logo-title-footer"></div>
+        <div id="unity-fullscreen-button"></div>
+        <div id="unity-build-title">Rush Legends</div>
+      </div>
+    </div>
+</section>
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+
+      // Shows a temporary message banner/ribbon for a few seconds, or
+      // a permanent error message on top of the canvas if type=='error'.
+      // If type=='warning', a yellow highlight color is used.
+      // Modify or remove this function to customize the visually presented
+      // way that non-critical warnings and error messages are presented to the
+      // user.
+      function unityShowBanner(msg, type) {
+        var warningBanner = document.querySelector("#unity-warning");
+        function updateBannerVisibility() {
+          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+        }
+        var div = document.createElement('div');
+        div.innerHTML = msg;
+        warningBanner.appendChild(div);
+        if (type == 'error') div.style = 'background: red; padding: 10px;';
+        else {
+          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+          setTimeout(function() {
+            warningBanner.removeChild(div);
+            updateBannerVisibility();
+          }, 5000);
+        }
+        updateBannerVisibility();
+      }
+
+      var buildUrl = "Build";
+      var loaderUrl = buildUrl + "/RL7.loader.js";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/RL7.data",
+        frameworkUrl: buildUrl + "/RL7.framework.js",
+        codeUrl: buildUrl + "/RL7.wasm",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "cww",
+        productName: "Rush Legends",
+        productVersion: "7.0",
+        showBanner: unityShowBanner,
+        // errorHandler: function(err, url, line) {
+        //    alert("error " + err + " occurred at line " + line);
+        //    // Return 'true' if you handled this error and don't want Unity
+        //    // to process it further, 'false' otherwise.
+        //    return true;
+        // },
+      };
+
+      // By default, Unity keeps WebGL canvas render target size matched with
+      // the DOM size of the canvas element (scaled by window.devicePixelRatio)
+      // Set this to false if you want to decouple this synchronization from
+      // happening inside the engine, and you would instead like to size up
+      // the canvas DOM size and WebGL render target sizes yourself.
+      // config.matchWebGLToCanvasSize = false;
+
+      // If you would like all file writes inside Unity Application.persistentDataPath
+      // directory to automatically persist so that the contents are remembered when
+      // the user revisits the site the next time, uncomment the following line:
+      // config.autoSyncPersistentDataPath = true;
+      // This autosyncing is currently not the default behavior to avoid regressing
+      // existing user projects that might rely on the earlier manual
+      // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
+      // expected to change.
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        // Mobile device style: fill the whole browser client area with the game canvas:
+
+        var meta = document.createElement('meta');
+        meta.name = 'viewport';
+        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
+        document.getElementsByTagName('head')[0].appendChild(meta);
+        document.querySelector("#unity-container").className = "unity-mobile";
+        canvas.className = "unity-mobile";
+
+        // To lower canvas resolution on mobile devices to gain some
+        // performance, uncomment the following line:
+        // config.devicePixelRatio = 1;
+
+
+      } else {
+        // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
+        canvas.style.width = "960px";
+        canvas.style.height = "600px";
+      }
+
+      document.querySelector("#unity-loading-bar").style.display = "block";
+
+      var script = document.createElement("script");
+      script.src = loaderUrl;
+      script.onload = () => {
+        createUnityInstance(canvas, config, (progress) => {
+          document.querySelector("#unity-progress-bar-full").style.width = 100 * progress + "%";
+              }).then((unityInstance) => {
+                document.querySelector("#unity-loading-bar").style.display = "none";
+                document.querySelector("#unity-fullscreen-button").onclick = () => {
+                  unityInstance.SetFullscreen(1);
+                };
+
+              }).catch((message) => {
+                alert(message);
+              });
+            };
+
+      document.body.appendChild(script);
+
+    </script>
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Patch notes</span>
+    <h1>Rush Legends <span>7.0</span></h1>
+    <p>Two new characters, big reworks across the roster, no more stamina and a brand new slide.</p>
+    <a id="download" class="btn" href="#" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+      Download for Windows (.exe)
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <h2>New characters</h2>
+
+    <div class="card">
+      <h3>Limiter <span class="pill new">New</span></h3>
+      <ul>
+        <li><b>Weapon, Katana:</b> click twice for a 2-hit slash all around you. Aim to hold a parry stance that blocks hits. A successful parry refunds your revolver shot and dashes you forward about 12 m, dealing 40 damage to anyone in the way. Kills refund your parry.</li>
+        <li><b>Skill, Revolver:</b> after a short windup, fires one big 80-damage shot. Any kill refunds it. You can cancel the shot into a parry or slash 0.3 s after firing.</li>
+        <li><b>Ult, Sniper:</b> scopes in so enemies glow red, then fires one 100-damage shot that goes through walls and players.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Echo <span class="pill new">New</span></h3>
+      <ul>
+        <li><b>Weapon:</b> silenced SMG with fast fire and a red dot sight.</li>
+        <li><b>Skill, Breach Charge:</b> sticks a charge on the wall you face. It blows a hole, then slows and blinds enemies behind it.</li>
+        <li><b>Ult, Riot Shield Ally:</b> an ally walks ahead of you for 10 s. Its shield bubble stops enemy shots.</li>
+      </ul>
+    </div>
+
+    <h2>Character changes</h2>
+
+    <div class="card">
+      <h3>Fyra</h3>
+      <ul>
+        <li><b>New skill, Flame Bullet:</b> fires a flame that sticks where it lands, then bursts into a big cross of fire that burns through walls for 8 s.</li>
+        <li><b>Ult:</b> explosive rounds have a bigger blast.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Hour</h3>
+      <ul>
+        <li><b>Reworked skill, Pull Cube:</b> throws a small cube that breaks the walls around it. For 4.5 s, enemies within 12 m walk at half speed and get slowly pulled in.</li>
+        <li>Faster throw animation.</li>
+        <li>Mag size up to 5. No-scope shots are less accurate.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Swift</h3>
+      <ul>
+        <li><b>New skill, Blast Jump:</b> a point-blank shotgun blast that launches you the opposite way, on the ground or in the air, and hurts anyone in front.</li>
+        <li><b>Reworked ult, Super Jump:</b> launches you far in the direction you're looking.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Sight</h3>
+      <ul>
+        <li>Rewind now gives back the health and ammo you had at that point, and you can't be hit while rewinding.</li>
+        <li>Rewind cooldown up from 10 s to 14 s.</li>
+        <li>New dark red and black rewind look.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Beam</h3>
+      <ul>
+        <li><b>New skill, Lightning Bolt:</b> a bolt that bounces off walls up to 5 times. Each leg deals 50 damage, slows, and can hit the same enemy again after a bounce.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Malina</h3>
+      <ul>
+        <li><b>New right-click:</b> sidestep dash with 3 charges. One charge comes back every 2 s.</li>
+        <li>During her ult you have infinite dashes.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Kat</h3>
+      <ul>
+        <li><b>New right-click:</b> leave a claw mark, then right-click again to teleport back to it (5 s cooldown). You stay invisible.</li>
+        <li>Invisibility is now partly visible up close to enemies or right after being shot.</li>
+        <li>Ult wave is faster, reaches much further (108 m) and has a 20% bigger hitbox.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Chizuru</h3>
+      <ul>
+        <li>Absorb now reflects 25% of the damage back at the shoother and absorbs ult charge. Removed reflect shot. </li>
+        <li>Reworked Bullet Hell.</li>
+      </ul>
+    </div>
+
+    <h2>Gameplay</h2>
+
+    <div class="card">
+      <ul>
+        <li><b>Stamina removed:</b> sprint, jump and wallrun as much as you like.</li>
+        <li><b>New sliding:</b> hold crouch while moving to slide. Sliding from a run gives a speed boost, keeps your momentum, and carries your air speed into the slide if you land holding crouch.</li>
+      </ul>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 1Car2Wills Games</span>
+    <a href="/">1car2wills.com</a>
+  </div>
+</footer>
+
+<script>
+  if (DOWNLOAD_EXE) {
+    const a = document.getElementById("download");
+    a.href = DOWNLOAD_EXE;
+    a.hidden = false;
+  }
+</script>
+  </body>
+</html>
