@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="TemplateData/style.css">
 <script>
 const DOWNLOAD_EXE = "https://drive.google.com/uc?export=download&id=1nTAuKRjNZIrRl1RdsqSRbmfMkh8Z1m0L";
+const DOWNLOAD_APK = "https://drive.google.com/uc?export=download&id=1HQ9kSADPw9GZr_T8aOCMuL1fM-LO4vjh";
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,7 +40,7 @@ const DOWNLOAD_EXE = "https://drive.google.com/uc?export=download&id=1nTAuKRjNZI
   .hero h1 span { color: var(--accent); }
   .hero p { font-size: 20px; color: #ccc; margin: 0 0 28px; max-width: 600px; }
 
-  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 30px; border-radius: 999px; font-weight: 700; font-size: 18px; text-decoration: none; background: var(--accent); color: #fff; box-shadow: 0 8px 28px rgba(224,24,45,.4); transition: transform .15s, background .15s; }
+  .btn { margin: 0 10px 10px 0; display: inline-flex; align-items: center; gap: 10px; padding: 14px 30px; border-radius: 999px; font-weight: 700; font-size: 18px; text-decoration: none; background: var(--accent); color: #fff; box-shadow: 0 8px 28px rgba(224,24,45,.4); transition: transform .15s, background .15s; }
   .btn:hover { transform: translateY(-2px); background: #b8111f; }
   .btn svg { width: 22px; height: 22px; fill: currentColor; }
 
@@ -208,6 +209,10 @@ const DOWNLOAD_EXE = "https://drive.google.com/uc?export=download&id=1nTAuKRjNZI
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
       Download for Windows (.exe)
     </a>
+    <a id="download-apk" class="btn" href="#" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/></svg>
+      Download for Android (.apk)
+    </a>
   </div>
 </header>
 
@@ -328,6 +333,11 @@ const DOWNLOAD_EXE = "https://drive.google.com/uc?export=download&id=1nTAuKRjNZI
     const a = document.getElementById("download");
     a.href = DOWNLOAD_EXE;
     a.hidden = false;
+  }
+  if (DOWNLOAD_APK) {
+    const b = document.getElementById("download-apk");
+    b.href = DOWNLOAD_APK;
+    b.hidden = false;
   }
 </script>
   </body>
