@@ -6,7 +6,7 @@
   EDIT THIS PAGE HERE
   LINKS:   paste a URL between the quotes ("" hides that button).
   ROADMAP: each item is { title, text }. Move items between
-           "done", "now" and "next" as you ship things.
+           "done" and "next" as you ship things.
            An empty list shows "Nothing here yet".
   FAQ:     each item is { q, a }. HTML is allowed in answers.
   ============================================================
@@ -23,49 +23,36 @@ const LINKS = {
 
 const ROADMAP = {
   done: [
-    { title: "Steam launch", text: "Unmatched Ego 2 arrives on Steam on 7 December 2026, with everything unlocked from the start." },
-    { title: "Steam features", text: "Achievements, weekly leaderboards, Steam Cloud saves and joining friends through Steam." },
-    { title: "Match replays", text: "Rewatch your matches from any angle." },
-    { title: "Volley Training", text: "A solo mode to practise volleys and chase your high score." },
-    { title: "Private rooms worldwide", text: "Host a private room in any region, and play it with friends on PC, browser and mobile." }
-  ],
-  now: [
-    // { title: "Your current update", text: "What you're working on right now." }
+    { title: "Steam release", text: "Releases on 7 December 2026 with all content unlocked." },
+    { title: "Steam integration", text: "Achievements, weekly leaderboards, Steam Cloud saves and Steam friend invites." },
+    { title: "Match replays", text: "Watch completed matches back from any angle." },
+    { title: "Volley Training", text: "A single-player mode for practising volleys." },
+    { title: "Private room regions", text: "Private rooms can be hosted in every available server region and joined from PC, browser and mobile." }
   ],
   next: [
-    { title: "More skills and awakenings", text: "New skills and awakenings to build your playstyle around." },
-    { title: "Passive system rework", text: "A reworked passive system with more meaningful choices." },
-    { title: "More core gameplay", text: "New fundamentals like base dribbling moves." },
-    { title: "More offline practice modes", text: "Single-player modes to sharpen your skills, like dribbling trials alongside Volley Training." },
-    { title: "Visual upgrades", text: "Better animations, VFX and overall visuals." }
+    { title: "New skills and awakenings", text: "" },
+    { title: "Passive system rework", text: "" },
+    { title: "Additional core mechanics", text: "Including basic dribbling moves." },
+    { title: "More single-player practice modes", text: "Such as dribbling trials." },
+    { title: "Visual improvements", text: "Animations, VFX and general visual quality." }
   ]
 };
 
 const FAQ = [
   { q: "What is Unmatched Ego 2?",
-    a: "A fast 3v3 third-person soccer game with flashy skills, awakenings and ranked play. Every match is short, chaotic and skill-based." },
-  { q: "Where can I play it? Is it cross-platform?",
-    a: "Yes. Unmatched Ego 2 is on Steam (PC), in your browser on CrazyGames, and on mobile through the App Store and Google Play. Players on all of these can play together in private rooms: share the room code and pick the same region." },
+    a: "Unmatched Ego 2 is a 3v3 third-person soccer game. Players use skills and awakenings to create chances and score, in both casual and ranked matches." },
+  { q: "Which platforms is it on? Is it cross-platform?",
+    a: "The game is available on Steam, in web browsers through CrazyGames, and on iOS and Android. Private rooms support cross-platform play: players on any platform can join the same room with the room code, as long as they select the same region." },
   { q: "Who is the game for?",
-    a: "Our main priority is a fun, casual experience you can jump into for a quick match. On top of that, we keep adding features for more experienced and competitive players, like Ranked, weekly leaderboards, replays and practice modes." },
-  { q: "What's different about the Steam version?",
-    a: "Everything is unlocked from the start, with no coins to grind and no ads. It also has Steam achievements, weekly Steam leaderboards, Steam Cloud saves, controller support and joining friends straight through Steam." },
-  { q: "When does the Steam version come out?",
-    a: "7 December 2026. You can wishlist it on Steam now to get notified." },
+    a: "The game is designed primarily as a casual experience. We also add features for experienced and competitive players, such as ranked matches, weekly leaderboards and match replays." },
+  { q: "How is the Steam version different?",
+    a: "All content is unlocked from the start, and there are no ads or in-game currency. The Steam version also includes achievements, weekly leaderboards, Steam Cloud saves, controller support and Steam friend invites." },
+  { q: "When does the Steam version release?",
+    a: "7 December 2026. You can add it to your wishlist on Steam to be notified at launch." },
   { q: "Is there cross-progression between platforms?",
-    a: "Not yet. Each platform has a different way of supporting the game (for example, the Steam version has everything unlocked, while mobile and browser use in-game unlocks), so progress is kept separate on each platform for now." },
+    a: "Not at the moment. Each platform uses a different monetization model, so progress is stored separately on each one." },
   { q: "How often is the game updated?",
-    a: "Updates won't come as often as in a big live-service game. We're a two-person team, and every update has to be built, synced and tested across Steam, browser and mobile, which takes time. When updates do land, they ship on all platforms." },
-  { q: "What game modes are there?",
-    a: "Quick Play, Ranked, private rooms with your own score and player limits, matches against bots, Volley Training and a tutorial for new players." },
-  { q: "How do I unlock Ranked?",
-    a: "Ranked opens once your player reaches 30 OVR. Win matches to climb from Amateur all the way to Egoist." },
-  { q: "Can I rejoin a Ranked match if I disconnect?",
-    a: "Yes. If you lose connection during a Ranked match, the game offers to put you back into the same match when you return to the menu." },
-  { q: "Which languages are supported?",
-    a: "The PC version supports English, Spanish, French, German, Portuguese (Brazil), Russian, Turkish, Japanese and Simplified Chinese." },
-  { q: "I found a bug or have an idea. How do I reach you?",
-    a: "Email us at <a href=\"mailto:1car2wills@gmail.com\">1car2wills@gmail.com</a>. Every report is read." }
+    a: "We are a two-person team, so updates are less frequent than in a typical live-service game. Each update is implemented and tested on every platform, and released on all platforms." }
 ];
 </script>
 <meta charset="UTF-8">
@@ -74,7 +61,7 @@ const FAQ = [
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
 <title>Unmatched Ego 2 | 1Car2Wills Games</title>
-<meta name="description" content="Unmatched Ego 2: fast 3v3 third-person soccer on Steam, iOS, Android and CrazyGames. FAQ and roadmap.">
+<meta name="description" content="Unmatched Ego 2, a 3v3 third-person soccer game on Steam, iOS, Android and CrazyGames. Roadmap and FAQ.">
 <style>
   :root {
     --bg: #ffffff;
@@ -151,19 +138,18 @@ const FAQ = [
   .jump a { text-decoration: none; border-bottom: 2px solid currentColor; padding-bottom: 2px; }
 
   /* Gallery */
-  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .gallery { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .gallery a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16/9; background: #111; }
   .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s; }
   .gallery a:hover img { transform: scale(1.04); }
 
   /* Roadmap */
-  .road { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .road { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
   .col { background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
   .col h3 { margin: 0 0 4px; font-size: 28px; display: flex; align-items: center; gap: 10px; }
   .col .sub { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
   .dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #000; flex: none; }
   .col.done .dot { background: #000; }
-  .col.now .dot { background: linear-gradient(90deg, #000 50%, transparent 50%); }
   .item { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-top: 10px; }
   .item strong { display: block; font-size: 16px; }
   .item span { color: var(--muted); font-size: 14px; }
@@ -226,9 +212,9 @@ const FAQ = [
   <div class="wrap hero-grid">
     <div class="shot"><img src="img/hero.webp" alt="Unmatched Ego 2 key art: a player striking a volley at goal"></div>
     <div>
-      <span class="badge">On Steam 7 December 2026</span>
+      <span class="badge">Coming to Steam on 7 December 2026</span>
       <h1><img class="logo" src="img/logo.webp" alt="Unmatched Ego 2"></h1>
-      <p>Fast 3v3 third-person soccer with flashy skills, awakenings and ranked play.</p>
+      <p>A 3v3 third-person soccer game with skills, awakenings and ranked matches.</p>
       <div class="stores">
         <a class="store" data-link="steam" target="_blank" rel="noopener">Steam</a>
         <a class="store" data-link="apple" target="_blank" rel="noopener">App Store</a>
@@ -243,8 +229,7 @@ const FAQ = [
 <section id="screens">
   <div class="wrap">
     <h2>Screenshots</h2>
-    <p class="lead">Skills, saves and last-second volleys.</p>
-    <div class="gallery">
+        <div class="gallery">
       <a href="img/ss1.webp" target="_blank" rel="noopener"><img src="img/ss1.webp" alt="Awakening skill effect next to the goal" loading="lazy"></a>
       <a href="img/ss2.webp" target="_blank" rel="noopener"><img src="img/ss2.webp" alt="Striker taking a shot in a public match" loading="lazy"></a>
       <a href="img/ss3.webp" target="_blank" rel="noopener"><img src="img/ss3.webp" alt="Players fighting for the ball in midfield" loading="lazy"></a>
@@ -258,11 +243,10 @@ const FAQ = [
 <section id="roadmap" class="faq-section">
   <div class="wrap">
     <h2>Roadmap</h2>
-    <p class="lead">What's out, what we're working on and what's coming next.</p>
+    <p class="lead">Released features and planned updates.</p>
     <div class="road">
-      <div class="col done"><h3><span class="dot"></span>Released</h3><p class="sub">Already in the game</p><div data-road="done"></div></div>
-      <div class="col now"><h3><span class="dot"></span>In progress</h3><p class="sub">Being built right now</p><div data-road="now"></div></div>
-      <div class="col next"><h3><span class="dot"></span>Planned</h3><p class="sub">Coming later</p><div data-road="next"></div></div>
+      <div class="col done"><h3><span class="dot"></span>Released</h3><p class="sub">Available now</p><div data-road="done"></div></div>
+      <div class="col next"><h3><span class="dot"></span>Planned</h3><p class="sub">Future updates</p><div data-road="next"></div></div>
     </div>
   </div>
 </section>
@@ -270,7 +254,7 @@ const FAQ = [
 <section id="faq" class="faq-section">
   <div class="wrap">
     <h2>FAQ</h2>
-    <p class="lead">Quick answers to the questions we get most.</p>
+    <p class="lead">Frequently asked questions about the game.</p>
     <div class="faq" id="faq-list"></div>
   </div>
 </section>
@@ -300,8 +284,8 @@ const FAQ = [
   document.querySelectorAll("[data-road]").forEach(function (box) {
     var items = ROADMAP[box.dataset.road] || [];
     box.innerHTML = items.length
-      ? items.map(function (it) { return '<div class="item"><strong>' + esc(it.title) + '</strong><span>' + esc(it.text) + '</span></div>'; }).join("")
-      : '<p class="empty">Nothing here yet. Check back soon.</p>';
+      ? items.map(function (it) { return '<div class="item"><strong>' + esc(it.title) + '</strong>' + (it.text ? '<span>' + esc(it.text) + '</span>' : '') + '</div>'; }).join("")
+      : '<p class="empty">No items yet.</p>';
   });
 
   // FAQ (answers may contain HTML, e.g. links)
