@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Travellers Support | 1Car2Wills Games</title>
+<meta name="description" content="Help and contact for Dear Travellers, the online co-op game where you and your crew keep a falling plane in the air.">
+<meta property="og:title" content="Dear Travellers Support">
+<meta property="og:description" content="Help, answers and contact for Dear Travellers.">
+<meta property="og:image" content="https://1car2wills.com/dt/support/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff; --bg-2: #f4f6fa; --line: #dcdcdc; --text: #111; --muted: #5d6470;
+    --red: #e3202b; --sky: #2f74c8; --sky-dark: #235a9e; --discord: #5865f2; --discord-dark: #4752c4;
+    --radius: 14px;
+    --display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: "Barlow", "Segoe UI", system-ui, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: var(--sky); }
+  a:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+  img { max-width: 100%; display: block; }
+  .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-family: var(--display); font-size: 26px; letter-spacing: .03em; text-transform: uppercase; text-decoration: none; color: var(--text); }
+  nav a.back { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 15px; }
+  nav a.back:hover { color: var(--text); }
+
+  .hero { background: #1d5fb0; }
+  .hero img { width: 100%; aspect-ratio: 3840 / 1646; object-fit: cover; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  section { padding: 72px 0; }
+  section.alt { background: var(--bg-2); }
+  h1, h2, h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: .02em; }
+  h1 { font-size: clamp(40px, 7vw, 76px); line-height: 1; margin: 0 0 12px; }
+  h1 span { color: var(--red); }
+  h2 { font-size: clamp(32px, 5vw, 50px); line-height: 1.05; margin: 0 0 12px; }
+  .lead { color: var(--muted); max-width: 680px; margin: 0 0 32px; font-size: 19px; }
+
+  .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .box { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; background: #fff; display: flex; flex-direction: column; gap: 8px; }
+  .box h3 { margin: 0; font-size: 26px; }
+  .box p { margin: 0; color: var(--muted); }
+  .btn { align-self: flex-start; margin-top: 10px; display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; color: #fff; background: var(--sky); transition: transform .15s, background .15s; }
+  .btn:hover { transform: translateY(-2px); background: var(--sky-dark); }
+  .btn.discord { background: var(--discord); }
+  .btn.discord:hover { background: var(--discord-dark); }
+  .btn svg { width: 22px; height: 22px; fill: currentColor; }
+
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+  .feature { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; }
+  .feature img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
+  .feature div { padding: 16px 20px 20px; }
+  .feature h3 { margin: 0 0 4px; font-size: 24px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+
+
+  footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  footer a { color: inherit; }
+
+  @media (max-width: 700px) { section { padding: 52px 0; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/">1Car2Wills</a>
+    <a class="back" href="/">&larr; All games</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <img src="hero.jpg" alt="Dear Travellers: a pilot with a hammer falls from a burning plane">
+</header>
+
+<section>
+  <div class="wrap">
+    <h1>Dear Travellers <span>Support</span></h1>
+    <p class="lead">Need help with Dear Travellers? Get in touch and we'll help. We read every message.</p>
+    <div class="contact">
+      <div class="box">
+        <h3>Email us</h3>
+        <p>For bugs, questions, feedback or reporting a player. Please include your device, iOS version and the game version.</p>
+        <a class="btn" href="mailto:1car2wills@gmail.com?subject=Dear%20Travellers%20support">1car2wills@gmail.com</a>
+      </div>
+      <div class="box">
+        <h3>Join the Discord</h3>
+        <p>Chat with other players, find a crew, share clips and get news about updates first.</p>
+        <a class="btn discord" href="https://discord.gg/nM7uVWW3Qv" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.4 2.8l-.23.46c1.8.44 2.63 1.07 3.5 1.84a14.7 14.7 0 0 0-12.95 0c.87-.77 1.840-1.46 3.5-1.84l-.23-.46a19.8 19.8 0 0 0-4.92 1.57C.9 9.04.06 13.59.48 18.08a19.9 19.9 0 0 0 6.03 3.04l.73-1.2a13 13 0 0 1-2.07-1l.5-.38a14.2 14.2 0 0 0 12.66 0l.5.38c-.66.39-1.35.73-2.08 1l.74 1.2a19.9 19.9 0 0 0 6.03-3.04c.5-5.2-.84-9.71-3.2-13.71ZM8.02 15.33c-1.18 0-2.15-1.080-2.15-2.42s.95-2.42 2.15-2.42 2.17 1.090 2.15 2.42c0 1.34-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42 2.17 1.09 2.15 2.42c0 1.34-.95 2.42-2.15 2.42Z"/></svg>
+          Join the Discord
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>About the game</h2>
+    <p class="lead">Dear Travellers is an online co-op game. You and your crew of pilots have one job: keep the plane in the air. Fires break out, the hull cracks, systems fail and the weather turns against you. Grab a tool, fix what's broken, and don't fall out.</p>
+    <div class="features">
+      <article class="feature">
+        <img src="fire.jpg" alt="A pilot spraying a fire extinguisher at flames on the plane" loading="lazy">
+        <div><h3>Put out fires</h3><p>Grab the extinguisher before the flames spread.</p></div>
+      </article>
+      <article class="feature">
+        <img src="hull.jpg" alt="Inside the plane, a crew member works on a broken hull next to the tool rack" loading="lazy">
+        <div><h3>Patch the hull</h3><p>Hammer, wrench and extinguisher: pick the right tool for each job.</p></div>
+      </article>
+      <article class="feature">
+        <img src="airliner.jpg" alt="The airliner cockpit flying past floating islands" loading="lazy">
+        <div><h3>Fly together</h3><p>Play with friends or with bots, on the jet or the big airliner.</p></div>
+      </article>
+      <article class="feature">
+        <img src="custom.jpg" alt="The shop with pilot shirts and a pilot in a captain's uniform" loading="lazy">
+        <div><h3>Dress your pilot</h3><p>Earn coins each flight and unlock outfits, skins and skills.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> 1Car2Wills Games</span>
+    <span><a href="/">More games</a> &middot; <a href="https://discord.gg/nM7uVWW3Qv" target="_blank" rel="noopener">Discord</a> &middot; <a href="mailto:1car2wills@gmail.com">1car2wills@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
