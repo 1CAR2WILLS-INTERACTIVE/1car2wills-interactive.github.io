@@ -1,0 +1,4 @@
+latest=4.0
+ios_latest=4.0
+google=https://play.google.com/store/apps/details?id=com.willdev.passengerPanic
+apple=
