@@ -51,8 +51,8 @@ const LINKS = {
 <meta name="description" content="Indie sports and action games by William Supian. Play Unmatched Ego 2 on iOS, Android and CrazyGames.">
 <style>
   :root {
-    /* Layout idea: black line on white paper, like the logo. One strip of rolling
-       wheels under the hero is the loud part; black "tyre" bands hold the featured
+    /* Layout idea: black line on white paper, like the logo. One car made of the
+       logo's arches and wheels driving under the hero is the loud part; black "tyre" bands hold the featured
        game and the footer; everything else is thin outlines and wide black type. */
     --paper: #ffffff;
     --wash: #f4f2f0;
@@ -134,17 +134,30 @@ const LINKS = {
   .hero h1 { margin: 0; line-height: 0; min-width: 0; }
   .hero-logo { aspect-ratio: 1500 / 760; width: 100%; object-fit: cover; object-position: center; }
 
-  /* The strip: the logo's arches and wheels, drawn as a road line */
-  .strip { margin-top: 56px; overflow: hidden; }
-  .strip svg { display: block; width: 100%; height: auto; }
-  .strip .line { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: square; }
-  .strip .road { stroke: var(--ink); stroke-width: 6; }
+  /* The lane: the logo's arches and wheels as a car that drives across the page,
+     tyres on the black panel below. A second copy one page-width behind makes it
+     come back in on the left while it leaves on the right. */
+  .lane {
+    --car-w: min(720px, 78vw);
+    position: relative; z-index: 1; overflow: hidden;
+    margin: 56px 0 -2px;
+    height: calc(var(--car-w) * 210 / 848);
+  }
+  .lane-track { position: absolute; inset: 0; animation: drive var(--drive, 12s) linear infinite; will-change: transform; }
+  .car {
+    position: absolute; bottom: 0; left: 50%;
+    display: block; width: var(--car-w); height: auto;
+    margin-left: calc(var(--car-w) / -2);
+  }
+  .car + .car { left: -50%; }
+  .car .line { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linecap: square; }
+  @keyframes drive { to { transform: translateX(100%); } }
   .tyre { fill: var(--ink); }
   .rim-gap { fill: var(--paper); }
   .rim { fill: none; stroke: var(--ink); stroke-width: 5; }
   .spoke { stroke: var(--ink); stroke-width: 5; stroke-linecap: butt; }
   .hub { fill: var(--ink); }
-  .spin { transform-box: fill-box; transform-origin: 50% 50%; animation: roll 9s linear infinite; }
+  .spin { transform-box: fill-box; transform-origin: 50% 50%; animation: roll var(--spin, 3s) linear infinite; }
   @keyframes roll { to { transform: rotate(360deg); } }
 
   /* Bands (black, like the tyres) */
@@ -217,7 +230,7 @@ const LINKS = {
     .hero-grid, .feature-grid, .studio-grid { grid-template-columns: 1fr; gap: 32px; }
     .hero .type { font-size: clamp(26px, 8vw, 44px); }
     .hero h1 { order: -1; max-width: 420px; }
-    .strip { margin-top: 36px; }
+    .lane { margin-top: 36px; }
     .games { grid-template-columns: 1fr 1fr; }
     .card, .card:nth-child(-n+2) { grid-column: span 1; }
     .card:nth-child(-n+2) h3 { font-size: 21px; }
@@ -227,12 +240,11 @@ const LINKS = {
     nav ul a { padding: 8px 10px; }
     .brand { font-size: 15px; }
     .games { grid-template-columns: 1fr; }
-    .strip svg { width: 640px; max-width: none; margin-left: 50%; transform: translateX(-50%); }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { transition: none !important; }
-    .spin { animation: none; }
+    .spin, .lane-track { animation: none; }
   }
 </style>
 </head>
@@ -273,28 +285,43 @@ const LINKS = {
       <h1><img class="hero-logo" src="logo.png" alt="1Car2Wills Games"></h1>
     </div>
 
-    <div class="strip" aria-hidden="true">
-      <svg viewBox="0 0 1200 270" focusable="false">
-        <path class="line" d="M0 170H302A118 118 0 0 1 538 170H662A118 118 0 0 1 898 170H1200"/>
-        <g>
-          <circle class="tyre" cx="420" cy="170" r="86"/>
-          <circle class="rim-gap" cx="420" cy="170" r="62"/>
-          <g class="spin">
-            <circle class="rim" cx="420" cy="170" r="50"/>
-            <path class="spoke" d="M420 120V220M376.700 145L463.300 195M376.700 195L463.300 145"/>
-          </g>
-          <circle class="hub" cx="420" cy="170" r="8"/>
+  </div>
+
+  <div class="lane" aria-hidden="true">
+    <div class="lane-track">
+      <svg class="car" viewBox="176 46 848 210" focusable="false">
+        <path class="line" d="M182 170H302A118 118 0 0 1 538 170H662A118 118 0 0 1 898 170H1018"/>
+        <circle class="tyre" cx="420" cy="170" r="86"/>
+        <circle class="rim-gap" cx="420" cy="170" r="62"/>
+        <g class="spin">
+          <circle class="rim" cx="420" cy="170" r="50"/>
+          <path class="spoke" d="M420 120V220M376.700 145L463.300 195M376.700 195L463.300 145"/>
         </g>
-        <g>
-          <circle class="tyre" cx="780" cy="170" r="86"/>
-          <circle class="rim-gap" cx="780" cy="170" r="62"/>
-          <g class="spin">
-            <circle class="rim" cx="780" cy="170" r="50"/>
-            <path class="spoke" d="M780 120V220M736.700 145L823.300 195M736.700 195L823.300 145"/>
-          </g>
-          <circle class="hub" cx="780" cy="170" r="8"/>
+        <circle class="hub" cx="420" cy="170" r="8"/>
+        <circle class="tyre" cx="780" cy="170" r="86"/>
+        <circle class="rim-gap" cx="780" cy="170" r="62"/>
+        <g class="spin">
+          <circle class="rim" cx="780" cy="170" r="50"/>
+          <path class="spoke" d="M780 120V220M736.700 145L823.300 195M736.700 195L823.300 145"/>
         </g>
-        <line class="road" x1="0" y1="259" x2="1200" y2="259"/>
+        <circle class="hub" cx="780" cy="170" r="8"/>
+      </svg>
+      <svg class="car" viewBox="176 46 848 210" focusable="false">
+        <path class="line" d="M182 170H302A118 118 0 0 1 538 170H662A118 118 0 0 1 898 170H1018"/>
+        <circle class="tyre" cx="420" cy="170" r="86"/>
+        <circle class="rim-gap" cx="420" cy="170" r="62"/>
+        <g class="spin">
+          <circle class="rim" cx="420" cy="170" r="50"/>
+          <path class="spoke" d="M420 120V220M376.700 145L463.300 195M376.700 195L463.300 145"/>
+        </g>
+        <circle class="hub" cx="420" cy="170" r="8"/>
+        <circle class="tyre" cx="780" cy="170" r="86"/>
+        <circle class="rim-gap" cx="780" cy="170" r="62"/>
+        <g class="spin">
+          <circle class="rim" cx="780" cy="170" r="50"/>
+          <path class="spoke" d="M780 120V220M736.700 145L823.300 195M736.700 195L823.300 145"/>
+        </g>
+        <circle class="hub" cx="780" cy="170" r="8"/>
       </svg>
     </div>
   </div>
@@ -434,6 +461,25 @@ const LINKS = {
     var url = LINKS[el.dataset.link];
     if (url) { el.href = url; } else { el.remove(); }
   });
+
+  // The car: same road speed on every screen, and wheels that turn to match it.
+  (function () {
+    var lane = document.querySelector(".lane");
+    var car = lane && lane.querySelector(".car");
+    if (!car) { return; }
+    var last = 0;
+    function fit() {
+      var w = lane.clientWidth, c = car.getBoundingClientRect().width;
+      if (!w || !c || w === last) { return; }
+      last = w;
+      var speed = Math.max(90, w / 12);   // pixels per second
+      var r = c * 86 / 848;               // tyre radius on screen
+      lane.style.setProperty("--drive", (w / speed).toFixed(2) + "s");
+      lane.style.setProperty("--spin", (2 * Math.PI * r / speed).toFixed(2) + "s");
+    }
+    fit();
+    window.addEventListener("resize", fit);
+  })();
 </script>
 </body>
 </html>
