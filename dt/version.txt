@@ -1,4 +1,4 @@
 latest=4.0
 ios_latest=3.0
 google=https://play.google.com/store/apps/details?id=com.willdev.passengerPanic
-apple=
+apple=https://apps.apple.com/us/app/dear-travelers-airline-chaos/id6844877924
