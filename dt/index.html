@@ -104,7 +104,7 @@ const LINKS = {
     margin: 0 0 14px;
     font-family: var(--display); font-stretch: 125%; font-weight: 900;
     text-transform: uppercase; letter-spacing: 0;
-    font-size: clamp(34px, 4.6vw, 60px); line-height: 1;
+    font-size: clamp(30px, 4.2vw, 48px); line-height: 1;
     overflow-wrap: anywhere; text-wrap: balance;
   }
   .hero p { color: var(--on-tyre-soft); font-size: 18px; margin: 0; max-width: 30em; }
@@ -160,6 +160,7 @@ const LINKS = {
   @media (max-width: 800px) {
     .hero { padding: 48px 0 64px; }
     .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+    .hero h1 { font-size: clamp(30px, 8.6vw, 56px); }
     section { padding: 64px 0; }
     nav ul a { padding: 8px 10px; font-size: 14px; }
     .features, .help { grid-template-columns: 1fr; }
