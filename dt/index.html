@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  ============================================================
+  EDIT THIS PAGE HERE
+  LINKS: paste a URL between the quotes ("" hides that button).
+  ============================================================
+-->
+<script>
+const LINKS = {
+  apple:      "https://apps.apple.com/us/app/dear-travelers-airline-chaos/id6844877924",
+  google:     "https://play.google.com/store/apps/details?id=com.willdev.passengerPanic",
+  crazygames: "https://www.crazygames.com/game/dear-travellers---airline-chaos",
+  discord:    "https://discord.gg/nM7uVWW3Qv"
+};
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<title>Dear Travellers | 1Car2Wills Games</title>
+<meta name="description" content="Dear Travellers, an online co-op game where you and your crew keep a falling plane in the air. Play on iOS, Android and CrazyGames.">
+<style>
+  :root {
+    /* Same idea as the main page: black line on white paper, like the logo.
+       The hero and footer are black "tyre" bands; the rest is thin outlines,
+       round ends and wide black type. */
+    --paper: #ffffff;
+    --wash: #f4f2f0;
+    --ink: #1c1a1a;
+    --ink-soft: #5c5756;
+    --tyre: #1c1a1a;
+    --on-tyre: #ffffff;
+    --on-tyre-soft: #c2bdbb;
+    --stroke: 3px;
+    --radius: 22px;
+    --display: "Archivo", "Arial Black", "Helvetica Neue", Arial, sans-serif;
+    --body: "Archivo", "Segoe UI", system-ui, Arial, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    font-stretch: 100%;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: var(--stroke) solid var(--ink); outline-offset: 4px; }
+  .hero a:focus-visible, footer a:focus-visible { outline-color: var(--on-tyre); }
+  img { max-width: 100%; display: block; }
+  .wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+
+  h2, h3, .brand {
+    font-family: var(--display);
+    font-stretch: 125%;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+  h2 { font-size: clamp(28px, 4.2vw, 48px); line-height: 1.02; margin: 0 0 12px; }
+  .lead { color: var(--ink-soft); max-width: 34em; margin: 0 0 40px; font-size: 18px; }
+  section { padding: 88px 0; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--paper);
+    border-bottom: var(--stroke) solid var(--ink);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; text-decoration: none; color: var(--ink); }
+  .brand svg { width: 28px; height: 28px; flex: none; }
+  nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+  nav ul a {
+    display: block; padding: 8px 14px; border-radius: 999px;
+    text-decoration: none; font-weight: 700; font-size: 15px; color: var(--ink);
+  }
+  nav ul a:hover { background: var(--ink); color: var(--paper); }
+
+  /* Hero (black band) */
+  .hero { background: var(--tyre); color: var(--on-tyre); padding: 72px 0 88px; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; }
+  .hero-grid > * { min-width: 0; }
+  .shot {
+    position: relative; aspect-ratio: 1920 / 823; overflow: hidden;
+    border-radius: var(--radius); border: var(--stroke) solid var(--on-tyre);
+    background: #2b2828;
+  }
+  .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .badge {
+    display: inline-block; padding: 4px 14px; border-radius: 999px; margin-bottom: 16px;
+    border: 2px solid var(--on-tyre); font-weight: 700; font-size: 13px;
+    text-transform: uppercase; letter-spacing: .06em;
+  }
+  .hero h1 {
+    margin: 0 0 14px;
+    font-family: var(--display); font-stretch: 125%; font-weight: 900;
+    text-transform: uppercase; letter-spacing: 0;
+    font-size: clamp(34px, 4.6vw, 60px); line-height: 1;
+    overflow-wrap: anywhere; text-wrap: balance;
+  }
+  .hero p { color: var(--on-tyre-soft); font-size: 18px; margin: 0; max-width: 30em; }
+  .stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .store {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    font-weight: 700; font-size: 16px; text-decoration: none;
+    border: var(--stroke) solid var(--on-tyre);
+    background: var(--on-tyre); color: var(--tyre);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .store.ghost { background: transparent; color: var(--on-tyre); }
+  .store:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--on-tyre-soft); }
+  .jump { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; font-weight: 700; }
+  .jump a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+
+  /* About: four picture tiles */
+  .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .feature {
+    background: var(--paper); border: var(--stroke) solid var(--ink);
+    border-radius: var(--radius); overflow: hidden; min-width: 0;
+  }
+  .feature img { width: 100%; aspect-ratio: 1100 / 507; object-fit: cover; border-bottom: var(--stroke) solid var(--ink); }
+  .feature div { padding: 20px 24px 24px; }
+  .feature h3 { margin: 0 0 6px; font-size: 22px; line-height: 1.1; }
+  .feature p { margin: 0; color: var(--ink-soft); }
+
+  /* Help */
+  #help { background: var(--wash); border-top: var(--stroke) solid var(--ink); }
+  .help { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .box {
+    background: var(--paper); border: var(--stroke) solid var(--ink);
+    border-radius: var(--radius); padding: 24px; min-width: 0;
+    display: flex; flex-direction: column; align-items: flex-start;
+  }
+  .box h3 { margin: 0 0 6px; font-size: 22px; line-height: 1.1; }
+  .box p { margin: 0 0 20px; color: var(--ink-soft); }
+  .btn {
+    display: inline-block; margin-top: auto; padding: 12px 24px; border-radius: 999px;
+    font-weight: 700; font-size: 16px; text-decoration: none;
+    border: var(--stroke) solid var(--ink); background: var(--ink); color: var(--paper);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink-soft); }
+
+  /* Footer (black band) */
+  footer { background: var(--tyre); color: var(--on-tyre-soft); padding: 44px 0; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px 32px; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; }
+  .foot-links a { font-weight: 700; text-decoration: none; color: var(--on-tyre); }
+  .foot-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  @media (max-width: 800px) {
+    .hero { padding: 48px 0 64px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+    section { padding: 64px 0; }
+    nav ul a { padding: 8px 10px; font-size: 14px; }
+    .features, .help { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    nav ul li:nth-child(-n+2) { display: none; }
+    .brand { font-size: 15px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- One wheel drawing, used in the top bar -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="wheel" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="48" fill="currentColor"/>
+    <circle cx="50" cy="50" r="34" fill="#fff"/>
+    <circle cx="50" cy="50" r="27" fill="none" stroke="currentColor" stroke-width="4"/>
+    <path d="M50 23V77M26.6 36.5L73.4 63.5M26.6 63.5L73.4 36.5" stroke="currentColor" stroke-width="4"/>
+    <circle cx="50" cy="50" r="5" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../"><svg aria-hidden="true"><use href="#wheel"/></svg>1 Car 2 Wills</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#help">Help</a></li>
+      <li><a href="../#games">All games</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="shot"><img src="support/hero.jpg" alt="Dear Travellers: a pilot with a hammer falls from a burning plane"></div>
+    <div>
+      <span class="badge">Online co-op</span>
+      <h1>Dear Travellers</h1>
+      <p>You and your crew of pilots have one job: keep the plane in the air.</p>
+      <div class="stores">
+        <a class="store" data-link="apple" target="_blank" rel="noopener">App Store</a>
+        <a class="store" data-link="google" target="_blank" rel="noopener">Google Play</a>
+        <a class="store ghost" data-link="crazygames" target="_blank" rel="noopener">Play on CrazyGames</a>
+      </div>
+      <div class="jump"><a href="#about">About the game</a><a href="#help">Get help</a></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About the game</h2>
+    <p class="lead">Dear Travellers is an online co-op game. You and your crew of pilots have one job: keep the plane in the air. Fires break out, the hull cracks, systems fail and the weather turns against you. Grab a tool, fix what's broken, and don't fall out.</p>
+    <div class="features">
+      <article class="feature">
+        <img src="support/fire.jpg" alt="A pilot spraying a fire extinguisher at flames on the plane" loading="lazy">
+        <div><h3>Put out fires</h3><p>Grab the extinguisher before the flames spread.</p></div>
+      </article>
+      <article class="feature">
+        <img src="support/hull.jpg" alt="Inside the plane, a crew member works on a broken hull next to the tool rack" loading="lazy">
+        <div><h3>Patch the hull</h3><p>Hammer, wrench and extinguisher: pick the right tool for each job.</p></div>
+      </article>
+      <article class="feature">
+        <img src="support/airliner.jpg" alt="The airliner cockpit flying past floating islands" loading="lazy">
+        <div><h3>Fly together</h3><p>Play with friends or with bots, on the jet or the big airliner.</p></div>
+      </article>
+      <article class="feature">
+        <img src="support/custom.jpg" alt="The shop with pilot shirts and a pilot in a captain's uniform" loading="lazy">
+        <div><h3>Dress your pilot</h3><p>Earn coins each flight and unlock outfits, skins and skills.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap">
+    <h2>Help and community</h2>
+    <p class="lead">Need help with Dear Travellers? Get in touch and we'll help. We read every message.</p>
+    <div class="help">
+      <div class="box">
+        <h3>Support</h3>
+        <p>For bugs, questions, feedback or reporting a player.</p>
+        <a class="btn" href="support/">Open support</a>
+      </div>
+      <div class="box" data-box="discord">
+        <h3>Join the Discord</h3>
+        <p>Chat with other players, find a crew, share clips and get news about updates first.</p>
+        <a class="btn" data-link="discord" target="_blank" rel="noopener">Join the Discord</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 1Car2Wills Games. Founded by William Supian.</span>
+    <span class="foot-links">
+      <a href="mailto:1car2wills@gmail.com">1car2wills@gmail.com</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy policy</a>
+      <a href="../">Home</a>
+      <a href="#top">Back to top</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+  // Links: fill from LINKS, remove buttons with no link yet.
+  document.querySelectorAll("[data-link]").forEach(function (el) {
+    var url = LINKS[el.dataset.link];
+    if (url) { el.href = url; return; }
+    var box = el.closest("[data-box]");
+    (box || el).remove();
+  });
+</script>
+</body>
+</html>
